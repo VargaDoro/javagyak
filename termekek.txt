@@ -1,0 +1,4 @@
+A1 100 alma 27
+A1 200 alma 27
+B2 50 körte 27
+C3 300 banan 27
